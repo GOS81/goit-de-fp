@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+*.log
+part1_streaming/checkpoint_fp/
+part2_batch_datalake/logs/
+part2_batch_datalake/plugins/
+part2_batch_datalake/datalake/
